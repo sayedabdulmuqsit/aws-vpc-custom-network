@@ -21,6 +21,8 @@ A custom Virtual Private Cloud built entirely from scratch — no default VPC us
 
 ![VPC Architecture Diagram](assets/architecture-diagram.svg)
 
+
+```
 my-custom-vpc (10.0.0.0/16)
 │
 ├── public-subnet (10.0.1.0/24)
@@ -28,8 +30,9 @@ my-custom-vpc (10.0.0.0/16)
 │   └── Verified live with a test EC2 instance (public IP assigned)
 │
 └── private-subnet (10.0.2.0/24)
-└── No internet route — fully isolated
-└── Reserved for backend resources (e.g. RDS)
+    └── No internet route — fully isolated
+    └── Reserved for backend resources (e.g. RDS)
+```
 ---
 
 ## 🧠 Why This Architecture
